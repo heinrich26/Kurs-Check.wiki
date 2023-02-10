@@ -18,3 +18,24 @@ Folgende Aspekte waren uns besonders wichtig:
 - Umwandlung in ein für PÄKOs nützliches Format
 - Nutzerfreundlichkeit und Übersichtlichkeit – Nutzer soll sich nicht mit Vorschriften beschäftigen müssen
 - Cross-Compilation für Windows, MacOS und Linux
+
+
+## Installation
+
+### Windows
+
+1. `Kurs-Check-SuS-1.2.2.msi` herunterladen
+2. Installer ausführen
+    Eine Warnung mit "Der Computer wurde durch Windows geschützt" sollte sich öffnen. 
+4. _**Kurs-Check**_ sollte jetzt im Startmenü zu finden sein
+
+### MacOS
+
+1. `Kurs-Check-SuS-1.2.2.pkg` herunterladen
+2. Installer ausführen
+3. _**Kurs-Check**_ sollte jetzt im Startmenü zu finden sein
+
+https://www.wikihow.com/Install-Software-from-Unsigned-Developers-on-a-Mac#Allowing-a-Program
+
+</details>
+
