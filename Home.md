@@ -1,6 +1,6 @@
 ## Willkommen im **Kurs-Check** Wiki!
 
-<!-- [![Gradle Package](https://github.com/heinrich26/Kurs-Check/actions/workflows/gradle-build.yml/badge.svg)](https://github.com/heinrich26/Kurs-Check/actions/workflows/gradle-build.yml) -->
+[![Gradle Package](https://github.com/heinrich26/Kurs-Check/actions/workflows/gradle-build.yml/badge.svg)](https://github.com/heinrich26/Kurs-Check/actions/workflows/gradle-build.yml)
 
 **Kurs-Check** ist eine App, um die Kurswahl an Berliner Schulen zu erleichtern, ohne auf proprietäre Infrastruktur oder Enterprise Software zu setzen, ganz nach dem Motto:
 
@@ -24,18 +24,25 @@ Folgende Aspekte waren uns besonders wichtig:
 
 ### Windows
 
-1. `Kurs-Check-SuS-1.2.2.msi` herunterladen
+1. `Kurs-Check-SuS-*.msi` herunterladen.
 2. Installer ausführen
-    Eine Warnung mit "Der Computer wurde durch Windows geschützt" sollte sich öffnen. 
-4. _**Kurs-Check**_ sollte jetzt im Startmenü zu finden sein
+    - Eine Warnung mit "Der Computer wurde durch Windows geschützt" sollte sich öffnen.
+    - Klicke auf **<u>Weitere Informationen</u>**.
+    - Klicke **<u>Trotzdem ausführen</u>**.
+    - Fahre mit der Installation durch den Installer fort...
+3. _**Kurs-Check**_ sollte jetzt im Startmenü zu finden sein!
+
 
 ### MacOS
 
-1. `Kurs-Check-SuS-1.2.2.pkg` herunterladen
-2. Installer ausführen
-3. _**Kurs-Check**_ sollte jetzt im Startmenü zu finden sein
+1. `Kurs-Check-SuS-*.pkg` herunterladen.
+2. In `Finder > Downloads` Installer ausführen!<br>Ein Dialog sollte erscheinen, dass die Anwendung nicht geöffnet werden kann.
+3. Öffne die Systemeinstellungen
+4. Gehe zu `Sicherheit & Datenschutz`
+5. Klicke auf das Schloss unten links um Änderungen machen zu können und folge den Anweisungen.
+6. Klicke nun auf **<u>Trotzdem Installieren</u>** neben _"Kurs-Check wurde vom Öffnen blockiert, da es von einem Unbekannten Entwickler ist."_
+7. Folge den weiteren Anweisungen um die App zu öffnen und zu installieren.
+8. _**Kurs-Check**_ sollte jetzt im Menü zu finden sein!
 
-https://www.wikihow.com/Install-Software-from-Unsigned-Developers-on-a-Mac#Allowing-a-Program
-
-</details>
+[Visuelle Anleitung](https://www.wikihow.com/Install-Software-from-Unsigned-Developers-on-a-Mac#Allowing-a-Program)
 
