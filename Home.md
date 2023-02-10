@@ -44,5 +44,5 @@ Folgende Aspekte waren uns besonders wichtig:
 7. Folge den weiteren Anweisungen um die App zu öffnen und zu installieren.
 8. _**Kurs-Check**_ sollte jetzt im Menü zu finden sein!
 
-[Visuelle Anleitung](https://www.wikihow.com/Install-Software-from-Unsigned-Developers-on-a-Mac#Allowing-a-Program)
+[Visuelle Anleitung (extern)](https://www.wikihow.com/Install-Software-from-Unsigned-Developers-on-a-Mac#Allowing-a-Program)
 
