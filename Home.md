@@ -36,13 +36,7 @@ Folgende Aspekte waren uns besonders wichtig:
 ### MacOS
 
 1. `Kurs-Check-SuS-*.pkg` herunterladen.
-2. In `Finder > Downloads` Installer ausführen!<br>Ein Dialog sollte erscheinen, dass die Anwendung nicht geöffnet werden kann.
-3. Öffne die Systemeinstellungen
-4. Gehe zu `Sicherheit & Datenschutz`
-5. Klicke auf das Schloss unten links um Änderungen machen zu können und folge den Anweisungen.
-6. Klicke nun auf **<u>Trotzdem Installieren</u>** neben _"Kurs-Check wurde vom Öffnen blockiert, da es von einem Unbekannten Entwickler ist."_
-7. Folge den weiteren Anweisungen um die App zu öffnen und zu installieren.
-8. _**Kurs-Check**_ sollte jetzt im Menü zu finden sein!
-
-[Visuelle Anleitung (extern)](https://www.wikihow.com/Install-Software-from-Unsigned-Developers-on-a-Mac#Allowing-a-Program)
+2. In `Finder > Downloads` den Installer Rechtsklicken / `Cmd`-anklicken und auf `Öffnen` drücken!<br>Ein Dialog sollte erscheinen, dass die Anwendung nicht sicher bzw. verifiziert ist.
+3. Folge den weiteren Anweisungen um die App zu öffnen und zu installieren.
+4. _**Kurs-Check**_ sollte jetzt im Menü zu finden sein!
 
