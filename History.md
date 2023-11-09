@@ -1,5 +1,6 @@
 ## Hier ein Dokument, welches ich zu Kurs-Checks Entstehungsgeschichte fand
-### Autor: Filip
+
+Autor: Filip
 
 Meine Hauptaufgabe: WPFs/Bugs testen
 
@@ -26,20 +27,19 @@ Fenster PFs fertigstellen
 - Letztes Fenster: "Weiter"-Button
 
 ## 31.05.
-Erstellen eines passenden PDFs
-Einfall, dass Name und Klasse abgefragt werden sollten
+- Erstellen eines passenden PDFs
+- Einfall, dass Name und Klasse abgefragt werden sollten
 
 ## 02.06.
 mit Herrn Heine besprochen, in welchem Format er die Kurswahl bekommen soll
 
 ## 09.06.
-Hendrik hat den ersten Snapshot geschickt und ich habe Bugs gesucht
-- gefunden:
-    - PW wird fälschlicher Weise benötigt
-    - Ge wird nicht als ausgewählt erkannt
+Hendrik hat den ersten Snapshot geschickt und ich habe Bugs gesucht und gefunden:
+- PW wird fälschlicher Weise benötigt
+- Ge wird nicht als ausgewählt erkannt
 
 Name: Kurs-Check \
-Slogan: Von Schülern für Schüler
+Slogan: _Von Schülern für Schüler_
 
 ## Besprechung der Präsentationsvorbereitung (Aufstellung der Gliederung)
 - Einleitung (Eric)
@@ -50,10 +50,3 @@ Slogan: Von Schülern für Schüler
 	- GK (Konrad)
 - Vorteile/Vergleich zu anderen Programmen (zu Bolle) (Tibor)
 - Schluss und Fragen (Carlo)
-
-
-## Erwartungen
-- Jeder ungefähr gleiche Einbindung
-- Vereinfachung für Thomas Heine und die 10. Klassen
-## Probleme
-- Hendrik und Konrad haben viel alleine gearbeitet, ohne uns (außerhalb der Schulstunden) über den Fortschritt zu informieren
