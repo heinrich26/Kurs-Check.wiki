@@ -11,13 +11,13 @@
 	"version": "1.0"
 }
 ```
-2. 
+2. Danach erstellst du eine neue Konfiguration im `schools`-Directory dieses Repositories. Du kannst die Konfiguration einer anderen Schule kopieren und erstmal mit dem oben gewählten Namen hochladen, um zu sehen ob es funktioniert hat. Später kann die Konfiguration einfach nach Bedarf weiter angepasst werden.
 
 # Anpassen der Konfiguration
 
 ## Versionierung
 
-Wie bereits in der Schulliste aufgetaucht, besitzt jede _Config_ eine `"jsonVersion": <major.minor>`. Diese dient dazu, Kompatibilität zwischen Wahldaten und Konfigurationsdaten zu gewährleisten. **Kurs-Check** wird sich weigern, Dateien zu laden, welche eine andere `major`-Version als die Konfiguration haben und den Nutzer warnen, sollte sich die `minor`-Version geändert haben.
+Wie bereits in der Schulliste aufgetaucht, besitzt jede _Config_ eine `"jsonVersion": <major.minor>`. Diese dient dazu, Kompatibilität zwischen Wahldaten und Konfigurationsdaten zu gewährleisten. **Kurs-Check** wird sich weigern, Dateien zu laden, welche eine andere `major`-Version als die Konfiguration haben und den Nutzer warnen, sollte sich die `minor`-Version geändert haben. Die Version muss sowohl in der **Schulliste** als auch der **schuleigenen Konfiguration** angepasst werden.
 
 Mache ich eine gravierende Änderung, beispielsweise eine Entfernung von Kursen oder füge neue Regeln hinzu, ist es Ratsam die `major`-Zahl zu erhöhen. 
 
@@ -38,7 +38,9 @@ Eine schöne Übersicht des Formats kann [hier](https://json-schema.app/view/%23
 
 ## Eine Wahlzeile weiter spezifizieren/einschränken
 
+> Vielleicht hast du überlegt neue Wahlzeilen hinzuzufügen, um ein von den Zeilen aus den AV-Prüfungen abweichendes Verhalten zu erzielen. Doch in der Config muss einer Wahlzeile eine Eindeutige Nummer haben - das würde bedeuten man müsse von der ursprünglichen Nummer abweichen, was man (vielleicht) nicht möchte.
 
+Dafür gibt es eine Lösung: Die Nummer der Zeilen wird beim Export **als der Rest einer Division durch 512** ausgegeben. Das bedeutet, man kann Zeile 4 auch durch Zeile 516, 1028, ... beschreiben.
 
 # Behind the Scenes
 
