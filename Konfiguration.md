@@ -16,7 +16,7 @@
 # Anpassen der Konfiguration
 
 
-<iframe src="https://json-schema.app/view/%23?url=https%3A%2F%2Fraw.githubusercontent.com%2Fheinrich26%2FKurs-Check%2Fmaster%2Fres%2Fschema.json" title="abc"></iframe>
+<iframe src="https://www.google.com"></iframe>
 
 
 # Tipps und Tricks
