@@ -13,9 +13,9 @@ Sie ist das Ergebnis eines Softwareprojekts des Informatik LKs 2021-2023 am Will
 
 Folgende Aspekte waren uns besonders wichtig:
 - Konfigurabilität der Wahlmöglichkeiten ohne Code-Änderung/Programmaktualisierung
-- ein anpassbares System vom Regeln, dass den Vorgaben der VO-GO gerecht wird
+- ein anpassbares System vom Regeln, dass den Vorgaben der _VO-GO_ gerecht wird
 - *idiotensichere* Eingabe – ungültige Eingaben sollten unmöglich sein
-- Umwandlung in ein für PÄKOs nützliches Format
+- Umwandlung in ein für PäKos nützliches Format: `csv` & `LUSD-PDF`
 - Nutzerfreundlichkeit und Übersichtlichkeit – Nutzer soll sich nicht mit Vorschriften beschäftigen müssen
 - Cross-Compilation für Windows, MacOS und Linux
 
