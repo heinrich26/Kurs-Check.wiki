@@ -15,8 +15,23 @@
 
 # Anpassen der Konfiguration
 
+## Versionierung
 
-<iframe src="https://www.google.com"></iframe>
+Wie bereits in der Schulliste aufgetaucht, besitzt jede _Config_ eine `"jsonVersion": <major.minor>`. Diese dient dazu, Kompatibilität zwischen Wahldaten und Konfigurationsdaten zu gewährleisten. **Kurs-Check** wird sich weigern, Dateien zu laden, welche eine andere `major`-Version als die Konfiguration haben und den Nutzer warnen, sollte sich die `minor`-Version geändert haben.
+
+Mache ich eine gravierende Änderung, beispielsweise eine Entfernung von Kursen oder füge neue Regeln hinzu, ist es Ratsam die `major`-Zahl zu erhöhen. 
+
+Bei kleineren und/oder rückwärtskompatiblen Änderungen kann die `minor`-Zahl inkrementiert werden.
+
+## Die Config
+
+Die Konfiguration besteht grundsätzlich aus 3-4 großen Teilen:
+1. Fächer
+2. Regeln
+3. Wahlzeilen
+4. Weitere Werte zum Anpassen des Verhaltens
+
+Eine schöne Übersicht des Formats kann [hier](https://json-schema.app/view/%23?url=https%3A%2F%2Fraw.githubusercontent.com%2Fheinrich26%2FKurs-Check%2Fmaster%2Fres%2Fschema.json) angesehen werden. Manche Properties werden auf der Seite nicht ganz vollständig dargestellt, in diesem Falle ist es Ratsam das [Schema](https://github.com/heinrich26/Kurs-Check/blob/master/res/schema.json) selbst, oder die Beispiele/[Configs anderer Schulen](https://github.com/heinrich26/Kurs-Check/tree/data/schools) zu betrachten.
 
 
 # Tipps und Tricks
