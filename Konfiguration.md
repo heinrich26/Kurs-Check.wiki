@@ -11,7 +11,7 @@
 	"version": "1.0"
 }
 ```
-2. Danach erstellst du eine neue Konfiguration im `schools`-Directory dieses Repositories. Du kannst die Konfiguration einer anderen Schule kopieren und erstmal mit dem oben gewählten Namen hochladen, um zu sehen ob es funktioniert hat. Später kann die Konfiguration einfach nach Bedarf weiter angepasst werden.
+2. Danach erstellst du eine neue Konfiguration im `schools`-Directory dieses [Repositories](https://github.com/heinrich26/Kurs-Check/tree/data/schools). Du kannst die Konfiguration einer anderen Schule kopieren und erstmal mit dem oben gewählten Namen hochladen, um zu sehen ob es funktioniert hat. Später kann die Konfiguration einfach nach Bedarf weiter angepasst werden.
 
 # Anpassen der Konfiguration
 
