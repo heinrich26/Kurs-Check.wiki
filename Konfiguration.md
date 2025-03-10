@@ -42,6 +42,10 @@ Eine schöne Übersicht des Formats kann [hier](https://json-schema.app/view/%23
 
 Dafür gibt es eine Lösung: Die Nummer der Zeilen wird beim Export **als der Rest einer Division durch 512** ausgegeben. Das bedeutet, man kann Zeile 4 auch durch Zeile 516, 1028, ... beschreiben.
 
+## Einen Kurs nicht als Prüfungsfach 1-4 wählbar machen
+
+`brauchtWPF: true` setzen, auch wenn es kein WPF ist. Der Trick funktioniert offensichtlich nicht für Fächer die als WPF angeboten werden, dann muss Aufgabenfeld -1 oder eine Anpassung der Wahlzeilen vorgenommen werden.
+
 # Behind the Scenes
 
 Kurs-Check lädt beim Start die [Liste der Schulen](https://github.com/heinrich26/Kurs-Check/blob/data/per-school-settings.json) aus diesem Repository. Daraus werden die verfügbaren Schulen abgeleitet, welche dann aus dem `schools`-Directory des selben _Branch's_ geladen werden können.
