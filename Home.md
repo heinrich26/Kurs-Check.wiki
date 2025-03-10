@@ -40,3 +40,7 @@ Folgende Aspekte waren uns besonders wichtig:
 3. Folge den weiteren Anweisungen um die App zu öffnen und zu installieren.
 4. _**Kurs-Check**_ sollte jetzt im Menü zu finden sein!
 
+
+### Linus
+
+- cringe, wer nicht selbst kompiliert (`./gradlew :app:run`, eventuell muss das Skript vorher mit `chmod` ausführbar gemacht werden)
