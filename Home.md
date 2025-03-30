@@ -6,7 +6,7 @@
 
 > Von Schülern für Schüler
 
-Sie ist das Ergebnis eines Softwareprojekts des Informatik LKs 2021-2023 am Willi-Graf-Gymnasium.
+Sie ist das Ergebnis des Softwareprojekts im Informatik LK 21-23 am Willi-Graf-Gymnasium.
 
 
 ## Über **Kurs-Check**
@@ -36,11 +36,11 @@ Folgende Aspekte waren uns besonders wichtig:
 ### MacOS
 
 1. `Kurs-Check-SuS-*.pkg` herunterladen.
-2. In `Finder > Downloads` den Installer Rechtsklicken / `Cmd`-anklicken und auf `Öffnen` drücken!<br>Ein Dialog sollte erscheinen, dass die Anwendung nicht sicher bzw. verifiziert ist.
+2. In `Finder > Downloads` den Installer [rechtsklicken / `Cmd` halten und anklicken] und auf `Öffnen` drücken!<br>Ein Dialog sollte erscheinen, dass die Anwendung nicht sicher bzw. verifiziert ist.
 3. Folge den weiteren Anweisungen um die App zu öffnen und zu installieren.
 4. _**Kurs-Check**_ sollte jetzt im Menü zu finden sein!
 
 
 ### Linus
 
-- cringe, wer nicht selbst kompiliert (`./gradlew :app:run`, eventuell muss das Skript vorher mit `chmod` ausführbar gemacht werden)
+- cringe, wer nicht selbst kompiliert (`./gradlew :app:run`, oder für einen Installer: `./gradlew :app:jpackage` [outputs in `out/executable/basic`])
