@@ -21,3 +21,6 @@ Auf macOS sollte sich im Startmenü eine 2. Verknüpfung – `wahl-merger` – f
 wahl-merger --help
 ```
 ausgegeben werden.
+
+## Windows Paket GUID
+Kurs-Check benutzt die GUID: `928348ff-a1f1-4e0d-881c-11256e369b08`
