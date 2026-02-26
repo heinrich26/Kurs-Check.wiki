@@ -46,6 +46,11 @@ Dafür gibt es eine Lösung: Die Nummer der Zeilen wird beim Export **als der Re
 
 `brauchtWPF: true` setzen, auch wenn es kein WPF ist. Der Trick funktioniert offensichtlich nicht für Fächer die als WPF angeboten werden, dann muss Aufgabenfeld -1 oder eine Anpassung der Wahlzeilen vorgenommen werden.
 
+## Automatisches Ausblenden von Kursen mit `KonfliktRegel` verhindern
+
+Wird ein Kurs, welcher Teil einer (Toplevel-)`KonfliktRegel` ist als Prüfungsfach gewählt, werden alle weiteren Kurse aus der Regel ausgeblendet (weil Sie nicht mehr wählbar sind).
+Ist dieses Verhalten nicht gewünscht, kann die `KonfliktRegel` 2-fach in `NotRegel` ge-wrappt werden. Das System "findet" die Regel dann beim Ausblenden nicht mehr, das restliche Verhalten bleibt erhalten.
+
 # Behind the Scenes
 
 Kurs-Check lädt beim Start die [Liste der Schulen](https://github.com/heinrich26/Kurs-Check/blob/data/per-school-settings.json) aus diesem Repository. Daraus werden die verfügbaren Schulen abgeleitet, welche dann aus dem `schools`-Directory des selben _Branch's_ geladen werden können.
