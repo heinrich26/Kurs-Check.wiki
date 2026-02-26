@@ -22,5 +22,5 @@ wahl-merger --help
 ```
 ausgegeben werden.
 
-## Windows Paket GUID
+# Windows Paket GUID
 Kurs-Check benutzt die GUID: `928348ff-a1f1-4e0d-881c-11256e369b08`
